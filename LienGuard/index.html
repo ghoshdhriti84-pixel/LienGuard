@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111c34">
+  <meta name="description" content="LienGuard helps independent businesses organize transaction records and check saved evidence.">
+  <title>LienGuard — Transaction evidence, organized</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="LienGuard home" data-page="dashboard">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 27 7v8c0 7.3-4.7 12.2-11 14C9.7 27.2 5 22.3 5 15V7l11-4Z" fill="none" stroke="currentColor" stroke-width="2.3"/><path d="m11.3 15.8 3.1 3.1 6.7-7" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="brand-copy"><strong>LienGuard</strong><small>TRUSTED RECORDS</small></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <button class="nav-item active" type="button" data-page="dashboard"><span class="nav-icon" data-icon="grid"></span>Dashboard</button>
+        <button class="nav-item" type="button" data-page="transactions"><span class="nav-icon" data-icon="arrows"></span>Transactions</button>
+        <button class="nav-item" type="button" data-page="vault"><span class="nav-icon" data-icon="vault"></span>Evidence Vault</button>
+        <button class="nav-item" type="button" data-page="risk"><span class="nav-icon" data-icon="shield"></span>Risk Checker</button>
+        <button class="nav-item" type="button" data-page="dossier"><span class="nav-icon" data-icon="file"></span>Dossier Generator</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="nav-item" type="button" data-page="settings"><span class="nav-icon" data-icon="settings"></span>Settings</button>
+        <div class="sidebar-note"><span class="note-shield" data-icon="lock"></span><strong>Your records stay yours.</strong><p>Transaction data is stored in the local SQLite database.</p></div>
+        <div class="profile"><span class="avatar">LG</span><span class="profile-copy"><strong>Demo workspace</strong><small>Local SQLite data</small></span><span class="profile-menu" aria-hidden="true">···</span></div>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+        <div class="breadcrumb"><span>Workspace</span><span class="crumb-slash">/</span><strong id="currentPageLabel">Dashboard</strong></div>
+        <div class="topbar-right"><span class="demo-pill"><i></i> DEMO MODE</span><span class="topbar-divider"></span><button class="help-button" type="button" data-page="settings"><span data-icon="help"></span><span>Help &amp; guidance</span></button><span class="top-avatar">LG</span></div>
+      </header>
+      <main id="mainContent" tabindex="-1"></main>
+      <footer class="app-footer"><span>LIENGUARD · AWS IIT BOMBAY HACKATHON DEMO</span><span>Local prototype · Not legal or financial advice</span></footer>
+    </div>
+  </div>
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
